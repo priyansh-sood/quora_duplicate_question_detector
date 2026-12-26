@@ -59,3 +59,8 @@ The app averages the scores for both question orders. It labels a pair "Duplicat
 - Abbreviation handling.
 - FastAPI endpoint.
 - Semantic cache for chatbots, to reuse answers to repeated questions.
+
+## Notebooks
+
+- `train_distilbert_kaggle.ipynb`: final DistilBERT training and test evaluation.
+- The other notebook: earlier Colab work (exploration and experiments).
